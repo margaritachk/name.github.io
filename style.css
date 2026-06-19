@@ -1,0 +1,237 @@
+@import url('https://.googleapis.com');
+
+body{
+    margin: 0;
+    
+}
+.upperlvl{
+    background-image: url("src/background2.jpg");
+}
+.title{
+    font-family: 'Lexend Giga', sans-serif;
+    font-weight: 500;
+    margin-top: 1%;
+    margin-left: 3%;
+}
+h1{
+    font-family: "Unbounded", sans-serif;
+    font-weight: normal;
+    color: #6c3535;
+    font-size: 350%;
+
+}
+.search{
+    width: 60%;
+    height: 7%;
+    background-color: #D69292;
+    opacity: 50%;
+
+
+}
+header{
+    width: 100%;
+    height: 15vh;
+    background-color: #E28787;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    font-family: "Unbounded", sans-serif;
+    font-weight: 300;
+}
+
+.logo{
+    padding-top: 1%;
+    padding-left: 2%;
+    padding-bottom: 1%;
+    width: 5%;
+}
+
+.aside{
+    position: relative;
+    width: 19%;  
+    height: 90vh;
+    pointer-events: none
+
+}
+.all{
+    display: flex;
+    justify-content: space-between;
+
+}
+.btn1{
+    width: 7%;
+    height: 6vh;
+    border-radius: 30px;
+    border-color: #FFBDBD;
+    background-image: linear-gradient(to right, #FFB9BA, #D35759);
+    color: white;
+    font-family: "Unbounded";
+    font-weight: 300;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn2{
+    margin-right: 3%;
+    width: 8%;
+    height: 6vh;
+    border-radius: 30px;
+    border-color: #FFBDBD;
+    background-image: linear-gradient(to right, #FFB9BA, #D35759);
+    color: white;
+    font-family: "Unbounded";
+    font-size:smaller;
+    font-weight: 300;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.btn1:hover {
+    background-color: #ce9cb2;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+.btn2:hover {
+    background-color: #ce9cb2;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+
+}
+.btnAdd{
+    margin-top: 5%;
+    width: 40%;
+    height: 16%;
+    border-top-right-radius: 40%;
+    border-top-left-radius: 40%;
+    border-bottom-left-radius: 50%;
+    border-bottom-right-radius: 50%;
+    border-top: 10%;
+    border-bottom: 10%;
+    background-color: rgb(241, 197, 236);
+    cursor: pointer;
+    color: rgb(0, 0, 0);
+    font-family: "Lexend Giga", sans-serif;
+    font-weight: 400;
+    transition: all 0.3s ease;
+}
+.btnAdd:hover {
+    background-color: #ce9cb2;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+
+}
+.sect{
+    width: 30%;
+    text-align: center;
+}
+.buquets{
+    margin-top: 8%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+.bq{
+    width: 80%;
+    pointer-events: none;
+}
+.main{
+    display: flex;
+    background-image: url("src/background3.jpg");
+}
+.firstRow{
+    display: flex;
+    gap: 10%;
+
+}
+.secondRow{
+    margin-top: 9%;
+    margin-bottom: 10%;
+    gap: 10%;
+    display: flex;
+
+}
+.footer {
+    background: #A85757;
+    color: white;
+    padding: 6%;
+    text-align: center;
+}
+
+.foot {
+    margin: 5px 0;
+    font-family: "Lexend Giga";
+    font-weight: 300;
+}
+.foot2 {
+    margin: 5px 0;
+    font-family: "Lexend Giga";
+    font-weight: 300;
+    font-size: xx-small;
+}
+
+.container {
+    width: 100vw; height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    perspective: 400px;
+}
+
+.block {
+    height: 60vh;
+    aspect-ratio: 6 / 4;
+    border-radius: 3%;
+    margin: 3em;
+    background: #eaeaea;
+    box-sizing: border-box;
+}
+
+.second {
+    transform-style: flat;
+    background: url("src/background5.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.inner {
+    width: 100%; height: 100%;
+    backdrop-filter: blur(7px);
+    border-radius: 3%;
+    display: flex;
+    color: rgb(0, 0, 0);
+    align-items: center;
+    flex-direction: column;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.inner p {
+    padding: 3em;
+}
+
+.Aboutus {
+    margin: 0;
+    padding: 0;
+    background: url("src/background4.jpg");
+    background-size: cover;
+    font-family: 'Quicksand', sans-serif;
+    background-position: center;
+}
+.Contacts{
+    background-image: url("src/background2.jpg");
+    
+}
+.tg {
+    width: 8%;
+
+}
+.ds {
+    width: 8%;
+
+}
+.ws {
+    width: 8%;
+}
+.inst {
+    width: 8%;
+}
